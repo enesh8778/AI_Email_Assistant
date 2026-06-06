@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>AI Mail</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="sidebar">
+
+        <h2>AI Summarizer</h2>
+
+        <button id="loadBtn">
+            Load Email
+        </button>
+
+        <button id="summarizeBtn">
+            Summarize
+        </button>
+
+        <button id="replyBtn">
+            Generate Reply
+        </button>
+
+        <button id="voiceBtn">
+            Voice Assistant
+        </button>
+
+        <button onclick="addToCalendar()" id="calendarBtn">
+            Add to Calendar
+        </button>
+
+        <button onclick="detectSpam()" id="spamBtn">
+        Detect Spam
+        </button>
+
+    </div>
+
+    <div class="main">
+
+        <textarea
+            id="emailText"
+            placeholder="Click Load mail">
+        </textarea>
+
+        <div id="output">
+            Result will appear here...
+        </div>
+
+    </div>
+
+</div>
+
+<script src="popup.js"></script>
+
+</body>
+</html>

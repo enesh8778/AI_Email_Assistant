@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    width: 640px;
+    height: 450px;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+.container {
+    display: flex;
+    height: 100%;
+    padding: 10px;
+    gap: 10px;
+}
+
+.sidebar {
+    width: 200px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 15px;
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.sidebar button {
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    background: rgba(255, 255, 255, 0.08);
+    color: white;
+    cursor: pointer;
+    font-size: 13px;
+
+    transition: all 0.25s ease;
+}
+.sidebar button:hover {
+    background: linear-gradient(135deg, #38bdf8, #6366f1);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+.main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+textarea,
+#output {
+    border-radius: 20px;
+    padding: 15px;
+    border: none;
+    font-size: 13px;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    color: white;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+textarea {
+    height: 150px;
+    resize: none;
+}
+
+#output {
+    flex: 1;
+    overflow-y: auto;
+}
+
+#output::-webkit-scrollbar {
+    width: 6px;
+}
+
+#output::-webkit-scrollbar-thumb {
+    background: #38bdf8;
+    border-radius: 10px;
+}
